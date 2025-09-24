@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"ContaBancariaTest::testDeposito":0.01,"ContaBancariaTest::testSaque":0,"ContaBancariaTest::testSaldoNegativo":0,"ContaBancariaTest::testDepositoInvalido":0.002,"ContaBancariaTest::testSaqueInvalido":0}}
